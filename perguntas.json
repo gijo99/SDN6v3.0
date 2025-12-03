@@ -1,0 +1,642 @@
+[
+{
+  "q": "O que é matéria? Dê um exemplo.",
+  "a": ["Energia", "Água", "Luz", "Som"],
+  "c": 1
+},
+{
+  "q": "O que é a propriedade da inércia?",
+  "a": ["Tendência de manter o estado de movimento ou repouso", "Capacidade de flutuar", "Mudança de forma quando aquecida", "Transformação química"],
+  "c": 0
+},
+{
+  "q": "Cite uma propriedade geral da matéria com exemplo: a massa.",
+  "a": ["Massa é a quantidade de matéria, como em um livro", "Massa é a cor de um objeto", "Massa é o cheiro da substância", "Massa é a forma de um líquido"],
+  "c": 0
+},
+{
+  "q": "Cite uma propriedade geral da matéria com exemplo: o volume.",
+  "a": ["Volume é o espaço ocupado, como água em um copo", "Volume é a cor de um objeto", "Volume é a densidade", "Volume é a temperatura"],
+  "c": 0
+},
+{
+  "q": "Qual a diferença entre materiais orgânicos e sintéticos? Dê um exemplo.",
+  "a": ["Orgânicos vêm da natureza, como madeira; sintéticos são feitos pelo homem, como plástico", "Orgânicos são plásticos, sintéticos são metais", "Orgânicos são gases, sintéticos são líquidos", "Não existe diferença"],
+  "c": 0
+},
+{
+  "q": "Uma mola que volta à forma original é exemplo de que propriedade?",
+  "a": ["Elasticidade", "Dureza", "Massa", "Volume"],
+  "c": 0
+},
+{
+  "q": "Uma madeira quebrada em partes menores é exemplo de que propriedade?",
+  "a": ["Fragilidade", "Elasticidade", "Densidade", "Inércia"],
+  "c": 0
+},
+{
+  "q": "Qual a importância da reciclagem?",
+  "a": ["Reduz o lixo e protege o meio ambiente", "Aumenta a poluição", "Cria novas doenças", "Não tem importância"],
+  "c": 0
+},
+{
+  "q": "O que é compostagem?",
+  "a": ["Transformação de lixo orgânico em adubo", "Separação de líquidos e sólidos", "Reciclagem de plástico", "Queima de lixo"],
+  "c": 0
+},
+{
+  "q": "Qual a diferença entre fenômeno físico e químico?",
+  "a": ["Físico não altera a substância; químico forma nova substância", "Físico cria cores novas; químico muda forma", "Físico produz som; químico produz calor", "Não há diferença"],
+  "c": 0
+},
+{
+  "q": "Qual evidência indica que houve transformação química?",
+  "a": ["Formação de nova substância, cor ou gás", "Mudança de tamanho", "Mudança de estado físico", "Mudança de forma apenas"],
+  "c": 0
+},
+{
+  "q": "Cite um fenômeno químico com mudança de cor e liberação de gás.",
+  "a": ["Oxidação de ferro", "Derretimento de gelo", "Dissolução de sal em água", "Evaporação de água"],
+  "c": 0
+},
+{
+  "q": "O que diferencia mistura homogênea de heterogênea?",
+  "a": ["Homogênea tem aparência uniforme, heterogênea tem fases visíveis", "Homogênea é líquida, heterogênea é sólida", "Homogênea é mais densa que heterogênea", "Não há diferença"],
+  "c": 0
+},
+{
+  "q": "Dê um exemplo de mistura heterogênea trifásica.",
+  "a": ["Água, óleo e areia", "Água e sal", "Ar e oxigênio", "Açúcar e água"],
+  "c": 0
+},
+{
+  "q": "Dê um exemplo de mistura heterogênea polifásica.",
+  "a": ["Areia com pedrinhas e folhas", "Sal dissolvido em água", "Água pura", "Suco de laranja homogêneo"],
+  "c": 0
+},
+{
+  "q": "Qual método separa sólidos de líquidos em uma mistura?",
+  "a": ["Filtração", "Destilação", "Evaporação", "Centrifugação"],
+  "c": 0
+},
+{
+  "q": "Como funciona o processo de decantação?",
+  "a": ["Sólidos sedimentam e o líquido é separado", "Mistura é aquecida até evaporar", "Separa-se pela densidade do metal", "Transforma sólido em líquido"],
+  "c": 0
+},
+{
+  "q": "Quando é usada a destilação como método de separação?",
+  "a": ["Para separar líquidos com diferentes pontos de ebulição", "Para separar sólidos de líquidos", "Para quebrar substâncias químicas", "Para medir a densidade de líquidos"],
+  "c": 0
+},
+  {
+    "q": "Qual é a ordem dos níveis de organização dos seres vivos da menor até a maior parte?",
+    "a": ["Célula, tecido, órgão, sistema, organismo", "Órgão, tecido, célula, sistema, organismo", "Tecido, célula, sistema, órgão, organismo", "Organismo, sistema, órgão, tecido, célula"],
+    "c": 0
+  },
+  {
+    "q": "Do que são formadas as moléculas?",
+    "a": ["De átomos", "De células", "De órgãos", "De tecidos"],
+    "c": 0
+  },
+  {
+    "q": "Qual é, segundo os níveis de organização dos seres vivos, a menor unidade viva?",
+    "a": ["Célula", "Molécula", "Tecido", "Órgão"],
+    "c": 0
+  },
+  {
+    "q": "Cite um exemplo de molécula",
+    "a": ["Água (H2O)", "Célula animal", "Ossos", "Pulmão"],
+    "c": 0
+  },
+  {
+    "q": "Como são formados tecidos e órgãos?",
+    "a": ["Células iguais formam tecidos; tecidos formam órgãos", "Órgãos formam tecidos; tecidos formam células", "Células formam órgãos diretamente", "Moléculas formam órgãos diretamente"],
+    "c": 0
+  },
+  {
+    "q": "O que é um sistema e qual sua importância para o organismo?",
+    "a": ["Conjunto de órgãos que trabalham juntos para funções específicas", "Conjunto de células que fazem fotossíntese", "A parte mais externa da célula", "A força que mantém o corpo de pé"],
+    "c": 0
+  },
+{
+  "q": "Quais são os dois principais tipos de células e qual a diferença entre eles?",
+  "a": ["Procarionte (sem núcleo) e Eucarionte (com núcleo)", "Vegetal e Animal", "Tecido e Órgão", "Célula nervosa e muscular"],
+  "c": 0
+},
+{
+  "q": "Qual a principal característica das células procariontes e onde elas são encontradas?",
+  "a": ["Sem núcleo, poucas organelas; bactérias", "Com núcleo; plantas", "Sem membrana; fungos", "Com núcleo; animais"],
+  "c": 0
+},
+{
+  "q": "Quais são as partes principais de uma célula eucarionte?",
+  "a": ["Núcleo, citoplasma e membrana plasmática", "Núcleo, parede celular e cloroplasto", "Mitocôndria, ribossomo e lisossomo", "Retículo endoplasmático, Golgi e membrana"],
+  "c": 0
+},
+{
+  "q": "O que é o núcleo celular e qual é a sua função?",
+  "a": ["Centro de comando da célula, armazena material genético", "Fábrica de proteínas", "Produz energia", "Armazena água"],
+  "c": 0
+},
+{
+  "q": "Qual é a função da mitocôndria nas células eucariontes?",
+  "a": ["Gerar energia através da respiração celular", "Produzir proteínas", "Digestão intracelular", "Armazenar substâncias químicas"],
+  "c": 0
+},
+{
+  "q": "Qual é a função do retículo endoplasmático liso nas células eucariontes?",
+  "a": ["Produzir lipídios e metabolizar substâncias", "Sintetizar proteínas", "Gerar energia", "Armazenar água"],
+  "c": 0
+},
+{
+  "q": "Qual é a função dos lisossomos nas células eucariontes?",
+  "a": ["Digestão intracelular", "Produção de proteínas", "Síntese de lipídios", "Armazenamento de energia"],
+  "c": 0
+},
+{
+  "q": "Qual é a função do retículo endoplasmático rugoso nas células eucariontes?",
+  "a": ["Síntese de proteínas", "Produção de lipídios", "Digestão intracelular", "Gerar energia"],
+  "c": 0
+},
+{
+  "q": "Qual é a função dos ribossomos nas células eucariontes?",
+  "a": ["Auxiliar na síntese de proteínas", "Armazenar energia", "Produzir lipídios", "Fazer digestão intracelular"],
+  "c": 0
+},
+{
+  "q": "Qual é a função do complexo de Golgi nas células eucariontes?",
+  "a": ["Armazenar e exportar proteínas e lipídios", "Produzir energia", "Fazer digestão intracelular", "Sintetizar proteínas"],
+  "c": 0
+},
+{
+  "q": "Quais são as funções da membrana plasmática?",
+  "a": ["Proteger a célula e filtrar substâncias que entram e saem", "Produzir energia", "Armazenar proteínas", "Síntese de lipídios"],
+  "c": 0
+},
+{
+  "q": "Qual a função do citoplasma e do que ele é composto?",
+  "a": ["Acomoda organelas e dá forma à célula; composto pelo citosol", "Produz proteínas; composto de RNA", "Faz digestão; composto de enzimas", "Armazena energia; composto de lipídios"],
+  "c": 0
+},
+{
+  "q": "Quais estruturas podemos encontrar apenas nas células vegetais?",
+  "a": ["Parede celular, grandes vacúolos e plastos (cloroplastos)", "Mitocôndria e ribossomos", "Lisossomos e retículo rugoso", "Membrana plasmática e núcleo"],
+  "c": 0
+},
+{
+  "q": "Qual a função dos plastos e dos cloroplastos nas células vegetais?",
+  "a": ["Armazenar amido e realizar fotossíntese", "Produzir proteínas", "Gerar energia", "Fazer digestão intracelular"],
+  "c": 0
+},
+{
+  "q": "De acordo com a teoria celular, podemos dizer que as bactérias são seres vivos? Por quê?",
+  "a": ["Sim, pois apresentam células", "Não, pois não possuem núcleo", "Não, pois não respiram", "Sim, pois são visíveis"],
+  "c": 0
+},
+{
+  "q": "Qual é a função dos osteoblastos?",
+  "a": ["Produzir o material que forma o osso", "Manter o tecido ósseo rígido", "Transportar oxigênio", "Defender contra doenças"],
+  "c": 0
+},
+{
+  "q": "Qual é a função dos osteócitos?",
+  "a": ["Manter o tecido ósseo rígido e forte", "Produzir o material que forma o osso", "Conduzir impulsos nervosos", "Armazenar energia"],
+  "c": 0
+},
+{
+  "q": "Qual é a função das hemácias?",
+  "a": ["Transportar oxigênio", "Defender o corpo de doenças", "Ajudar na coagulação do sangue", "Produzir energia"],
+  "c": 0
+},
+{
+  "q": "Qual é a função dos leucócitos?",
+  "a": ["Defender o corpo de doenças", "Transportar oxigênio", "Auxiliar na digestão", "Armazenar proteínas"],
+  "c": 0
+},
+{
+  "q": "Qual é a função das plaquetas?",
+  "a": ["Ajudar na coagulação do sangue", "Transportar oxigênio", "Defender o corpo de doenças", "Produzir hormônios"],
+  "c": 0
+},
+{
+  "q": "Qual é o formato das células musculares e o que elas conseguem fazer?",
+  "a": ["Longas e alongadas; conseguem se contrair para realizar movimentos", "Esféricas; realizam digestão", "Planas; revestem órgãos", "Redondas; armazenam nutrientes"],
+  "c": 0
+},
+{
+  "q": "Quais são as três partes principais do neurônio e o que cada uma faz?",
+  "a": ["Dendritos (recebem sinais), corpo celular (processa sinais), axônio (envia sinais)", "Axônio (recebe sinais), corpo celular (envia sinais), dendritos (processam sinais)", "Dendritos (enviam sinais), axônio (recebe sinais), núcleo (processa sinais)", "Corpo celular (armazenar energia), axônio (fazer digestão), dendritos (produzir proteínas)"],
+  "c": 0
+},
+{
+  "q": "O que é um tecido e qual é a sua função?",
+  "a": ["Conjunto de células organizadas que realizam uma função específica", "Célula individual que armazena energia", "Conjunto de órgãos que trabalham juntos", "Conjunto de moléculas que formam proteínas"],
+  "c": 0
+},
+{
+  "q": "Quais são duas características do tecido epitelial?",
+  "a": ["Células bem juntas formando camadas; não possui vasos sanguíneos e se regenera rápido", "Células dispersas; possuem muitas fibras", "Possui células grandes e longas; especializadas em contração", "Formado por sangue e linfa"],
+  "c": 0
+},
+{
+  "q": "Cite dois locais onde encontramos tecido conjuntivo.",
+  "a": ["Ossos e tendões", "Cérebro e nervos", "Estômago e intestino", "Coração e pulmão"],
+  "c": 0
+},
+{
+  "q": "Classifique os três tipos de tecido muscular e diga se são voluntários ou involuntários.",
+  "a": ["Esquelético (voluntário), cardíaco (involuntário), liso (involuntário)", "Esquelético (involuntário), cardíaco (voluntário), liso (voluntário)", "Esquelético (involuntário), cardíaco (involuntário), liso (voluntário)", "Esquelético (voluntário), cardíaco (voluntário), liso (involuntário)"],
+  "c": 0
+},
+{
+  "q": "Qual é a função das células da glia?",
+  "a": ["Ajudar e proteger os neurônios", "Enviar sinais elétricos", "Produzir hormônios", "Gerar energia"],
+  "c": 0
+},
+{
+  "q": "Qual é a diferença entre cones e bastonetes?",
+  "a": ["Cones percebem cores; bastonetes percebem luz e sombra", "Cones percebem sons; bastonetes percebem luz", "Cones percebem cheiros; bastonetes percebem sabores", "Cones percebem dor; bastonetes percebem pressão"],
+  "c": 0
+},
+{
+  "q": "Onde estão localizadas as células fotorreceptoras do olho?",
+  "a": ["Na retina", "Na córnea", "Na íris", "No cristalino"],
+  "c": 0
+},
+{
+  "q": "Qual é a função da córnea?",
+  "a": ["Proteger o olho e ajudar a direcionar a luz", "Enviar impulsos ao cérebro", "Regular a entrada de luz", "Produzir lágrimas"],
+  "c": 0
+},
+{
+  "q": "Qual é a função da íris?",
+  "a": ["Controlar a entrada de luz ajustando o tamanho da pupila", "Focar a imagem", "Produzir lágrimas", "Proteger a retina"],
+  "c": 0
+},
+{
+  "q": "O cristalino funciona como uma lente. O que ele faz?",
+  "a": ["Focaliza a imagem ajustando sua curvatura", "Controla a entrada de luz", "Produz o líquido ocular", "Protege a retina"],
+  "c": 0
+},
+{
+  "q": "Qual é a função da retina?",
+  "a": ["Transformar a luz em impulsos elétricos", "Controlar a pupila", "Refletir a luz para o cristalino", "Regular a pressão do olho"],
+  "c": 0
+},
+{
+  "q": "Como o nervo óptico participa da visão?",
+  "a": ["Leva os impulsos da retina até o cérebro", "Produz lágrimas", "Regula a entrada de luz", "Focaliza a imagem"],
+  "c": 0
+},
+{
+  "q": "Como a imagem chega à retina?",
+  "a": ["Invertida pelo cristalino", "Direta e ampliada", "Em formato sonoro", "Em formato químico"],
+  "c": 0
+},
+{
+  "q": "Como o cérebro interpreta a imagem formada na retina?",
+  "a": ["Desinverte a imagem e cria a percepção visual", "Amplia a imagem", "Converte luz em calor", "Transmite a imagem para o cristalino"],
+  "c": 0
+},
+{
+  "q": "O que acontece no olho de uma pessoa com miopia?",
+  "a": ["A imagem se forma antes da retina, dificultando ver de longe", "A imagem se forma depois da retina, dificultando ver de perto", "A imagem se forma nas laterais da retina", "A pupila não abre o suficiente"],
+  "c": 0
+},
+{
+  "q": "Que tipo de lente corrige a miopia?",
+  "a": ["Lente côncava (divergente)", "Lente convexa (convergente)", "Lente cilíndrica", "Lente prismática"],
+  "c": 0
+},
+{
+  "q": "Por que a hipermetropia dificulta enxergar de perto?",
+  "a": ["Porque a imagem se forma depois da retina", "Porque a pupila não abre o suficiente", "Porque a retina não recebe luz", "Porque o cristalino não existe"],
+  "c": 0
+},
+{
+  "q": "Que tipo de lente corrige a hipermetropia?",
+  "a": ["Lente convexa (convergente)", "Lente côncava (divergente)", "Lente cilíndrica", "Lente prismática"],
+  "c": 0
+},
+{
+  "q": "O que causa o astigmatismo?",
+  "a": ["Irregularidade na curvatura da córnea", "Cristalino endurecido", "Retina invertida", "Pupila muito grande"],
+  "c": 0
+},
+{
+  "q": "Que lente corrige o astigmatismo?",
+  "a": ["Lente cilíndrica", "Lente côncava", "Lente convexa", "Lente dupla"],
+  "c": 0
+},
+{
+  "q": "O que é o glaucoma?",
+  "a": ["Aumento da pressão ocular que pode danificar o nervo óptico", "Falta de pigmento na retina", "Aumento da pupila", "Inflamação no cristalino"],
+  "c": 0
+},
+{
+  "q": "O glaucoma pode ser corrigido com lentes?",
+  "a": ["Não, porque danifica o nervo óptico e precisa de tratamento médico", "Sim, com lentes côncavas", "Sim, com lentes convexas", "Sim, com lentes cilíndricas"],
+  "c": 0
+},
+  {
+    "q": "O que a pele detecta através do tato?",
+    "a": ["Apenas luz", "Apenas sons", "Toque, pressão e temperatura", "Apenas movimentos rápidos"],
+    "c": 2
+  },
+  {
+    "q": "Qual é o principal órgão responsável pelo tato?",
+    "a": ["Olhos", "Ouvidos", "Pele", "Nariz"],
+    "c": 2
+  },
+  {
+    "q": "O olfato detecta odores por meio de:",
+    "a": ["Cílios das orelhas", "Moléculas químicas no ar", "Movimentos da língua", "Vibrações sonoras"],
+    "c": 1
+  },
+  {
+    "q": "As células olfatórias estão localizadas em qual estrutura?",
+    "a": ["Retina", "Epitélio olfativo", "Cóclea", "Papilas gustativas"],
+    "c": 1
+  },
+  {
+    "q": "Quantos sabores básicos a língua humana detecta?",
+    "a": ["Três", "Quatro", "Cinco", "Seis"],
+    "c": 2
+  },
+  {
+    "q": "As papilas gustativas são responsáveis por detectar:",
+    "a": ["Cheiros", "Sabores", "Luz", "Sons"],
+    "c": 1
+  },
+  {
+    "q": "Qual estrutura do ouvido capta vibrações sonoras?",
+    "a": ["Mecanorreceptores da cóclea", "Lentes do ouvido", "Papilas gustativas", "Fotorreceptores"],
+    "c": 0
+  },
+  {
+    "q": "A função dos mecanorreceptores no sistema auditivo é:",
+    "a": ["Perceber luz", "Detectar vibrações sonoras", "Criar impulsos elétricos voluntários", "Produzir saliva"],
+    "c": 1
+  },
+  {
+    "q": "Cones e bastonetes são encontrados em qual parte do olho?",
+    "a": ["Íris", "Retina", "Córnea", "Cristalino"],
+    "c": 1
+  },
+  {
+    "q": "Os cones são responsáveis pela percepção de:",
+    "a": ["Cheiros", "Cores", "Sabores", "Equilíbrio"],
+    "c": 1
+  },
+  {
+    "q": "Os bastonetes são responsáveis por detectar:",
+    "a": ["Intensidade luminosa", "Vibrações sonoras", "Cheiros", "Temperaturas"],
+    "c": 0
+  },
+  {
+    "q": "O que é miopia?",
+    "a": ["Dificuldade de enxergar de longe", "Dificuldade de enxergar de perto", "Visão duplicada", "Perda total da visão"],
+    "c": 0
+  },
+  {
+    "q": "Que tipo de lente corrige a miopia?",
+    "a": ["Convexa", "Côncava", "Cilíndrica", "Prismática"],
+    "c": 1
+  },
+  {
+    "q": "A hipermetropia causa dificuldade em enxergar:",
+    "a": ["De longe", "De perto", "Cores", "Movimento"],
+    "c": 1
+  },
+  {
+    "q": "Que tipo de lente corrige a hipermetropia?",
+    "a": ["Côncava", "Convexa", "Cilíndrica", "Fumê"],
+    "c": 1
+  },
+  {
+    "q": "O astigmatismo causa dificuldade em enxergar:",
+    "a": ["Somente de perto", "Somente de longe", "Linhas e detalhes", "Apenas cores"],
+    "c": 2
+  },
+  {
+    "q": "Que tipo de lente corrige o astigmatismo?",
+    "a": ["Côncava", "Fumê", "Cilíndrica", "Convexa"],
+    "c": 2
+  },
+  {
+    "q": "Qual é a camada mais externa da Terra?",
+    "a": ["Núcleo interno", "Crosta terrestre", "Manto superior", "Núcleo externo"],
+    "c": 1
+  },
+  {
+    "q": "Qual é uma característica da crosta terrestre?",
+    "a": ["É totalmente líquida", "É a camada mais fina e rígida", "É a mais quente da Terra", "É formada apenas por metais"],
+    "c": 1
+  },
+  {
+    "q": "O manto terrestre é composto principalmente por:",
+    "a": ["Gases leves", "Rochas semifundidas", "Metais líquidos", "Gelo comprimido"],
+    "c": 1
+  },
+  {
+    "q": "O que diferencia o núcleo externo do núcleo interno?",
+    "a": ["O externo é sólido e o interno é líquido", "O externo é líquido e o interno é sólido", "Ambos são gasosos", "Ambos são totalmente sólidos"],
+    "c": 1
+  },
+  {
+    "q": "O núcleo interno é composto principalmente por:",
+    "a": ["Ferro e níquel sólidos", "Rochas metamórficas", "Água em alta pressão", "Gases radioativos"],
+    "c": 0
+  },
+  {
+    "q": "Como se formam as rochas ígneas?",
+    "a": ["A partir da compactação de sedimentos", "Quando o magma esfria e solidifica", "Pelo desgaste de outras rochas", "Por reações químicas no fundo dos oceanos"],
+    "c": 1
+  },
+  {
+    "q": "Granito é um exemplo de rocha ígnea:",
+    "a": ["Extrusiva", "Intrusiva", "Sedimentar", "Metamórfica"],
+    "c": 1
+  },
+  {
+    "q": "O basalto é um exemplo de rocha ígnea:",
+    "a": ["Intrusiva", "Metamórfica", "Extrusiva", "Orgânica"],
+    "c": 2
+  },
+  {
+    "q": "As rochas sedimentares se formam principalmente por:",
+    "a": ["Fusão do magma", "Compactação de sedimentos", "Solidificação do vento", "Resfriamento do núcleo"],
+    "c": 1
+  },
+  {
+    "q": "Qual das seguintes é uma rocha sedimentar?",
+    "a": ["Granito", "Basalto", "Arenito", "Mármore"],
+    "c": 2
+  },
+  {
+    "q": "Como se formam as rochas metamórficas?",
+    "a": ["Por resfriamento do magma", "Por calor e pressão sobre outras rochas", "Por erosão da crosta terrestre", "Por processos biológicos"],
+    "c": 1
+  },
+  {
+    "q": "O mármore é um exemplo de rocha:",
+    "a": ["Metamórfica", "Sedimentar", "Extrusiva", "Orgânica"],
+    "c": 0
+  },
+  {
+    "q": "Como o manto influencia a formação de novas rochas?",
+    "a": ["Criando placas de gelo", "Fornecendo calor e movimento ao magma", "Produzindo ondas sonoras", "Refletindo luz solar"],
+    "c": 1
+  },
+  {
+    "q": "Qual é um uso comum do granito no cotidiano?",
+    "a": ["Combustível", "Construção de bancadas", "Fabricação de vidros", "Produção de alimentos"],
+    "c": 1
+  },
+  {
+    "q": "O calcário é usado frequentemente para:",
+    "a": ["Construir estradas", "Fabricar cimento", "Gerar energia elétrica", "Fazer circuitos eletrônicos"],
+    "c": 1
+  },
+  {
+    "q": "O que diz a Lei da Gravitação Universal?",
+    "a": ["Que os planetas giram em círculos perfeitos", "Que todos os corpos com massa se atraem mutuamente", "Que a gravidade só existe na Terra", "Que a luz é atraída apenas por estrelas"],
+    "c": 1
+  },
+  {
+    "q": "O que acontece com a força gravitacional se aumentamos a massa dos corpos?",
+    "a": ["A força diminui", "A força aumenta", "A força desaparece", "A força não muda"],
+    "c": 1
+  },
+  {
+    "q": "O que acontece com a gravidade quando dois corpos ficam mais próximos?",
+    "a": ["Aumenta", "Diminui", "Desaparece", "Fica igual"],
+    "c": 0
+  },
+  {
+    "q": "Qual é o formato mais adequado para representar a Terra?",
+    "a": ["Cubo", "Esfera perfeita", "Esferoide achatado", "Cilindro"],
+    "c": 2
+  },
+  {
+    "q": "Qual objeto do cotidiano se assemelha ao formato da Terra?",
+    "a": ["Laranja", "Caixa de sapato", "Papel retangular", "Pirâmide"],
+    "c": 0
+  },
+  {
+    "q": "O que causa os dias e as noites?",
+    "a": ["Movimento de translação", "Movimento de rotação da Terra", "A Lua bloqueando o Sol", "A inclinação dos polos"],
+    "c": 1
+  },
+  {
+    "q": "O que acontece quando uma região da Terra está voltada para o Sol?",
+    "a": ["É noite", "É dia", "É inverno", "O Sol se apaga"],
+    "c": 1
+  },
+  {
+    "q": "Qual movimento da Terra está associado ao ciclo anual e às estações do ano?",
+    "a": ["Rotação", "Translação", "Deriva continental", "Gravitação"],
+    "c": 1
+  },
+  {
+    "q": "O que causa as estações do ano?",
+    "a": ["A forma da Terra", "A inclinação do eixo terrestre e a translação", "A distância da Lua", "O tamanho dos oceanos"],
+    "c": 1
+  },
+  {
+    "q": "Qual fenômeno é resultado direto da translação?",
+    "a": ["Marés", "A sucessão dos dias", "O ano civil", "As fases da Lua"],
+    "c": 2
+  },
+  {
+    "q": "O que são fósseis?",
+    "a": ["Restos ou vestígios de seres vivos antigos preservados em rochas", "Rochas derretidas no interior da Terra", "Partes de animais ainda vivos", "Marcas deixadas por terremotos"],
+    "c": 0
+  },
+  {
+    "q": "O que pode se fossilizar?",
+    "a": ["Apenas ossos de mamíferos", "Somente plantas", "Restos ou marcas de seres vivos diversos", "Somente minerais"],
+    "c": 2
+  },
+  {
+    "q": "Em qual tipo de rocha os fósseis são mais encontrados?",
+    "a": ["Ígneas", "Sedimentares", "Metamórficas", "Magmáticas"],
+    "c": 1
+  },
+  {
+    "q": "Por que fósseis são mais comuns em rochas sedimentares?",
+    "a": ["Porque elas se formam em altas temperaturas", "Porque são formadas por magma", "Porque seus sedimentos permitem o soterramento e preservação", "Porque são as rochas mais raras do planeta"],
+    "c": 2
+  },
+  {
+    "q": "Como um fóssil se forma?",
+    "a": ["Através do congelamento da água", "Quando um ser vivo é soterrado e seus restos são preservados ao longo do tempo", "Quando magma envolve um organismo", "Quando há terremotos"],
+    "c": 1
+  },
+  {
+    "q": "O que são fósseis-moldes?",
+    "a": ["Minerais que se cristalizam no solo", "Marcas deixadas pelo organismo na rocha", "O organismo preservado inteiro", "Pedras lisas formadas por erosão"],
+    "c": 1
+  },
+  {
+    "q": "O que são fósseis-petrificados?",
+    "a": ["Organismos que viram poeira", "Vestígios de pegadas", "Restos orgânicos substituídos por minerais", "Marcas de fogo em rochas"],
+    "c": 2
+  },
+  {
+    "q": "O que significa 'tempo geológico'?",
+    "a": ["O tempo que leva para formar uma rocha", "O tempo histórico da humanidade", "O longo período de milhões de anos da história da Terra", "O tempo necessário para um fóssil derreter"],
+    "c": 2
+  },
+  {
+    "q": "O que indicam as camadas da Terra sobre os fósseis?",
+    "a": ["Que todas têm a mesma idade", "Que camadas mais profundas costumam ter fósseis mais antigos", "Que fósseis apenas aparecem na superfície", "Que fósseis mais antigos ficam acima dos recentes"],
+    "c": 1
+  },
+  {
+    "q": "Como os fósseis ajudam a estudar a evolução?",
+    "a": ["Mostram mudanças ao longo do tempo nos seres vivos", "Mostram apenas os seres vivos mais recentes", "Não revelam informações sobre o passado", "Revelam apenas informações sobre clima"],
+    "c": 0
+  },
+  {
+    "q": "Qual era geológica é conhecida como a 'Era dos Dinossauros'?",
+    "a": ["Cenozoica", "Paleozoica", "Mesozoica", "Arqueana"],
+    "c": 2
+  },
+  {
+    "q": "Qual evento marca o fim da era Mesozoica?",
+    "a": ["Grande glaciação", "Explosão cambriana", "Extinção dos dinossauros", "Formação da Lua"],
+    "c": 2
+  },
+  {
+    "q": "O que são as grandes extinções?",
+    "a": ["Períodos em que as rochas se transformam rapidamente", "Eventos em que muitos seres vivos desapareceram em pouco tempo", "Processos de erosão intensa", "Mudanças no clima local"],
+    "c": 1
+  },
+  {
+    "q": "Qual foi a maior extinção da história do planeta?",
+    "a": ["Extinção Permiana-Triássica", "Extinção dos Dinossauros", "Extinção Pleistocena", "Extinção Siluriana"],
+    "c": 0
+  },
+  {
+    "q": "Como os cientistas descobrem a idade dos fósseis?",
+    "a": ["Por adivinhação baseada no formato", "Por comparação com animais modernos", "Por datação radiométrica e estudo das camadas geológicas", "Por cor e tamanho"],
+    "c": 2
+  },
+  {
+    "q": "O que são combustíveis fósseis?",
+    "a": ["Rochas derretidas no manto", "Restos de seres vivos transformados ao longo de milhões de anos", "Gases criados na atmosfera", "Minérios metálicos raros"],
+    "c": 1
+  },
+  {
+    "q": "Qual é a importância dos combustíveis fósseis?",
+    "a": ["Produzem energia para atividades humanas", "São usados apenas como decoração", "São formados rapidamente", "Não têm aplicação prática"],
+    "c": 0
+  },
+  {
+    "q": "Qual é um impacto ambiental dos combustíveis fósseis?",
+    "a": ["Aumentam a biodiversidade", "Diminuem gases poluentes", "Contribuem para o aquecimento global", "Promovem o crescimento das plantas"],
+    "c": 2
+  },
+]
